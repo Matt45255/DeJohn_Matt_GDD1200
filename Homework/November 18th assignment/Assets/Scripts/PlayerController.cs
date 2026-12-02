@@ -6,9 +6,10 @@ using System.Collections;
 public class PlayerController : MonoBehaviour
 {
     //set values for physics
-    [SerializeField] private float speed = 5f;
-    [SerializeField] private float jumpHeight = 2f;
-    [SerializeField] private float gravity = -9.81f;
+    [SerializeField] private float speed;
+    [SerializeField] private float jumpHeight;
+    [SerializeField] private float gravity;
+    public playStat playStats;
 
 //
     private CharacterController controller;
@@ -24,6 +25,10 @@ public class PlayerController : MonoBehaviour
     {
         //creating the controller 
         controller = GetComponent<CharacterController>();
+
+        speed = playStats.getSpeed();
+        jumpHeight = playStats.getJumpHeight();
+        gravity = playStats.getGravity();
     }
 
     // Update is called once per frame

@@ -13,6 +13,6 @@ public class Projectile : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        projectile.velocity = transform.forward * speed;
+        projectile.linearVelocity = transform.forward * speed;
     }
 }
